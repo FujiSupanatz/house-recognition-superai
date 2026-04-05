@@ -1,0 +1,10 @@
+venv/
+train/
+test/
+prepared/normalized/
+*.pth
+submission.csv
+submission_final_beast.csv
+__pycache__/
+*.pyc
+.DS_Store

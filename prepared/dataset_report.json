@@ -1,0 +1,78 @@
+{
+  "seed": 42,
+  "folds": 5,
+  "train": {
+    "count": 2953,
+    "label_counts": {
+      "0": 1520,
+      "1": 1433
+    },
+    "format_counts": {
+      "jpeg": 2657,
+      "png": 296
+    },
+    "image_size_counts": {
+      "1920x925": 296,
+      "640x640": 2657
+    },
+    "source_prefix_counts": {
+      "ChokChai4": 168,
+      "MrtSutthisan": 296,
+      "img": 2489
+    },
+    "extension_mismatch_count": 296,
+    "extension_mismatch_by_label": {
+      "0": 66,
+      "1": 230
+    },
+    "extension_mismatch_by_source": {
+      "MrtSutthisan": 296
+    },
+    "fold_summary": {
+      "0": {
+        "count": 591,
+        "label_0": 304,
+        "label_1": 287
+      },
+      "1": {
+        "count": 591,
+        "label_0": 304,
+        "label_1": 287
+      },
+      "2": {
+        "count": 591,
+        "label_0": 304,
+        "label_1": 287
+      },
+      "3": {
+        "count": 590,
+        "label_0": 304,
+        "label_1": 286
+      },
+      "4": {
+        "count": 590,
+        "label_0": 304,
+        "label_1": 286
+      }
+    },
+    "unexpected_extra_files": [
+      ".csv"
+    ]
+  },
+  "test": {
+    "count": 1550,
+    "format_counts": {
+      "jpeg": 1550
+    },
+    "image_size_counts": {
+      "640x640": 1550
+    },
+    "extension_mismatch_count": 0,
+    "unexpected_extra_files": []
+  },
+  "prepared_tree": {
+    "write_methods": {
+      "exists": 4503
+    }
+  }
+}
